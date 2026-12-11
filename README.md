@@ -14,6 +14,12 @@
 
 ---
 
+## 修改说明
+1、添加了节点备注前面的自定义
+wget -qO- https://raw.githubusercontent.com/sampan79/newsuoha.sh/refs/heads/main/suoha.sh | bash -s -- install [自定义节点名称]
+
+2、订阅链接添加了随机字符防止被扫描。
+
 ## 核心特性
 
 - **全链路 0-RTT 极速握手加速（VPS 服务端 + 通用订阅 + Clash 订阅全覆盖）**：
